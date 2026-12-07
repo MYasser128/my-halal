@@ -2,7 +2,7 @@
   "expo": {
     "name": "HalalScan",
     "slug": "halalscan",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "orientation": "portrait",
     "icon": "./assets/logo.png",
     "userInterfaceStyle": "light",
@@ -38,6 +38,15 @@
         {
           "androidAppId": "ca-app-pub-4190475427615963~9332084864",
           "iosAppId": "ca-app-pub-4190475427615963~2909225247"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
         }
       ]
     ],
