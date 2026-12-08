@@ -1,0 +1,10 @@
+# Local build outputs (keep off EAS upload)
+/build-artifacts/
+/android/
+/ios/
+/data/
+*.apk
+*.aab
+mapping-*.txt
+scripts/__pycache__/
+**/*.pyc
